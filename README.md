@@ -13,6 +13,7 @@
 
 - [CodeLevel](https://github.com/make-smart-products/codelevel_pygo) — учебные карточки и викторины по Python и Go с автоматической публикацией в Telegram.
 - [Школа релейной защиты](https://github.com/make-smart-products/rza_school) — учебные посты со схемами и анимациями. Go управляет публикацией, Python формирует иллюстрации.
+- [Гофер Гоша](https://make-smart-products.github.io/go-gopher-cartoon/cartoon/go-gopher-series.html) — интерактивный мультфильм об основах Go из трёх коротких серий с озвучкой.
 
 ## Учебные работы на Go
 
