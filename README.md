@@ -6,7 +6,7 @@
 
 - [Requests API](https://github.com/make-smart-products/requests-api) — личный кабинет для работы с заявками и уведомлениями. Сервер на Go и SQLite, интерфейс на React и TypeScript.
 - [configo](https://github.com/make-smart-products/configo) — CLI на Go для проверки YAML, JSON и TOML, в том числе по JSON Schema. Подходит для локальной проверки и CI.
-- [Speed Match](https://github.com/make-smart-products/speed-match) — сервис для быстрых знакомств на офлайн-мероприятиях. Участники голосуют анонимно и видят только взаимные симпатии.
+- [Speed Match](https://github.com/make-smart-products/speed-match) · [Демо](https://speed-match-iw5t.onrender.com/) — сервис для быстрых знакомств на офлайн-мероприятиях. Участники голосуют анонимно и видят только взаимные симпатии.
 - [Die-cut Contour Generator](https://github.com/make-smart-products/die-cut-control) — инструмент на Python, который строит векторные контуры реза из PNG и JPEG и сохраняет их в PDF.
 
 ### Обучение и публикация
